@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Web Introduction</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+header {
+  background-color: #2596be;
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+article {
+  padding: 20px;
+  background-color: #f1f1f1;
+}
+
+
+.foto {
+  float: left;
+  margin-right: 15px;
+  width: 150px;
+  height: auto;
+}
+
+
+.clearfix::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 20px;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #ffffff;
+}
+
+footer {
+  background-color: #777;
+  padding: 10px;
+  text-align: center;
+  color: white;
+  margin-top: 20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h2>Rafsya Agnitraya Irawan</h2>
+</header>
+
+<article class="clearfix">
+  <h1>About me</h1>
+
+  <img src="profil.jpeg" class="foto">
+  <p>Lahir pada tanggal 3 April di Bogor, saya kini menjadi mahasiswa jurusan Sistem Informasi di Universitas Negeri Semarang. Hobi saya main game, main futsal, nonton film, dan olahraga dikit.</p>
+  <p>Saat ini, saya sedang mempelajari HTML dan CSS dasar. Kedepannya saya akan terus mengasah skill.</p>
+</article>
+
+<article>
+  <h2>Pendidikan</h2>
+  <table>
+    <tr>
+      <th>Foto</th>
+      <th>Sekolah</th>
+      <th>Keterangan</th>
+    </tr>
+    <tr>
+      <td><img src="SMAKES.png" width="100"></td>
+      <td>SMAS Kesatuan</td>
+      <td>Lulusan Kurikulum Merdeka</td>
+    </tr>
+    <tr>
+      <td><img src="UNNES.png" width="100"></td>
+      <td>Universitas Negeri Semarang</td>
+      <td>Mahasiswa Aktif Sistem Informasi</td>
+    </tr>
+  </table>
+</article>
+
+<footer>
+  <p>@rafsyaaii</p>
+</footer>
+
+</body>
+</html>
